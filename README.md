@@ -52,12 +52,8 @@ lib/
 - Android device or emulator
 - OpenAlex API key
 ### Installation
-1. Clone the repository and switch to the `phase-2` branch.
-2. Navigate to the Paperoni project directory:
-```bash
-cd solutions/phase-2/Paperoni
-```
-3. Install the dependencies:
+1. Clone the repository.
+2. Install the dependencies:
 ```bash
 flutter pub get
 ```
